@@ -15,6 +15,19 @@ I build responsive, accessible web applications with a focus on practical proble
 - **[TechBridge internship project](https://github.com/emmzyrayz/techbridge-task-1)** · Completed SIWES project
   Full-stack web application demonstrating practical API and database development.
 
+## Open-source contributions
+
+- **[Open Source Discovery Platform · PR #339](https://github.com/hannahro15/open-source-discovery-platform/pull/339)** · Merged
+  Added language and framework tags to project cards and made framework names searchable. Included component and search tests.
+
+## Recent public project rebuilds
+
+These are evolving demos and repositories, separate from my production projects.
+
+- **[Panda Academy](https://github.com/emmzyrayz/pandaacademy)** · Education platform demo with learner and tutor workspaces, quizzes, role-scoped APIs and accessibility improvements.
+- **[OkeyMart](https://github.com/emmzyrayz/OkeyMart)** · Responsive storefront rebuild with product variants, filters, a local cart and simulated checkout.
+- **[PanFlix](https://github.com/emmzyrayz/panflix)** · Movie and series discovery app with TMDB catalog integration, recommendations and on-demand trailer previews.
+
 ## Technical stack
 
 - Frontend: Next.js, React, TypeScript, JavaScript, Tailwind CSS
@@ -23,9 +36,9 @@ I build responsive, accessible web applications with a focus on practical proble
 
 ## Currently
 
-Building and improving production web applications, and beginning my open-source contribution journey.
+Building and improving web applications, rebuilding selected earlier projects, and contributing to open source.
 
-Open to internships, junior full-stack roles and meaningful collaborations.
+Open to paid freelance projects, internships, junior full-stack roles and open-source collaboration.
 
 ## Connect
 
