@@ -20,8 +20,8 @@ I build responsive, accessible web applications with a focus on practical proble
 - **[Open Source Discovery Platform · PR #339](https://github.com/hannahro15/open-source-discovery-platform/pull/339)** · Merged
   Added language and framework tags to project cards and made framework names searchable. Included component and search tests.
 
-- **[TV Info · PR #28](https://github.com/25mohit/tv-info/pull/28)** · Submitted, awaiting review
-  Implemented accessible catalog pagination with keyboard-operable Load more, an IntersectionObserver fallback, duplicate-request protection, and focus management. Added regression tests and verified keyboard behavior in Chromium.
+- **[TV Info · PR #28](https://github.com/25mohit/tv-info/pull/28)** · Merged
+  Implemented accessible catalog pagination with keyboard-operable Load more, an IntersectionObserver fallback, duplicate-request protection, and focus management. Addressed maintainer feedback with an automatic final-page focus regression test; all 55 local tests passed.
 
 ## Recent public project rebuilds
 
